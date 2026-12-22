@@ -15,7 +15,8 @@ spec:
       resources:
         limits:
           cpu: "4"
-          memory: "4Gi" # Un fallo es añadir la nvidia como GPU en el yaml, ya que como dicen en el enunciado únicamente se dispone de nodos CPU
+          memory: "16Gi" # En el enunciado pone que se peuden 16 GB de RAM por lo que quedaria asi, en caso de que el nodo no pueda mantener los 16 Gbs totales lo podemos reducir a 12 Gbs
+          # Un fallo es añadir la nvidia como GPU en el yaml, ya que como dicen en el enunciado únicamente se dispone de nodos CPU
         requests:
           cpu: "2"
-          memory: "4Gi"
+          memory: "4Gi" # En el enunciado pone que se peuden 16 GB de RAM por lo que quedaria asi, en caso de que el nodo no pueda mantener los 16 Gbs totales lo podemos reducir a 12 Gbs
