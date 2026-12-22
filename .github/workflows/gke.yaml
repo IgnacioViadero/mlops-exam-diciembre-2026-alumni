@@ -100,9 +100,9 @@ jobs:
       
       - name: Deploy to GKE
         run: |
-          kubectl apply -f k8s/api-deployment.yaml
           kubectl apply -f k8s/web-deployment.yaml
-          kubectl apply -f k8s/api-service.yaml
+          kubectl apply -f k8s/api-deployment.yaml
           kubectl apply -f k8s/web-service.yaml
+          kubectl apply -f k8s/api-service.yaml
           kubectl rollout restart deployment/mlops-exam-api-deployment
           kubectl rollout restart deployment/mlops-exam-web-deployment
