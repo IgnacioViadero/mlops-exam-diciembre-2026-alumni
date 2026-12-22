@@ -15,8 +15,7 @@ spec:
       resources:
         limits:
           cpu: "4"
-          memory: "4Gi"
-          nvidia.com/gpu: "1"
+          memory: "4Gi" # Un fallo es añadir la nvidia como GPU en el yaml, ya que como dicen en el enunciado únicamente se dispone de nodos CPU
         requests:
           cpu: "2"
           memory: "4Gi"
