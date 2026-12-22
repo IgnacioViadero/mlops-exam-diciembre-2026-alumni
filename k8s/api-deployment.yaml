@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: mlops-exam-api
-        image: mlops-exam-api 
+        image: us-central1-docker.pkg.dev/project-b7c1ab03-5f24-4f6b-809/mlops/mlops-exam-api:v1
         ports:
         - name: metrics
           containerPort: 5500
