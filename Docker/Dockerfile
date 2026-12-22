@@ -7,6 +7,7 @@ RUN apt-get update && apt-get upgrade -y && rm -rf /var/lib/apt/lists/*
 # Copiar el archivo de requisitos e instalar las dependencias
 COPY src/requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
+RUN pip uninstall setuptools
 
 # Copiar los scripts de la aplicación y el modelo
 COPY src/app.py .
